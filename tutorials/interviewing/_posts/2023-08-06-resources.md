@@ -90,3 +90,4 @@ And don't limit yourself to what I've listed above. If you find something that c
 # Other Resources
 
 - [Teach Yourself Programming in Ten Years](http://www.norvig.com/21-days.html) contains some excellent general advice. Don't worry too much about the specifics it mentions, but the mentality it encourages is spot-on.
+- [FrontendAtlas](https://frontendatlas.com/interview-questions/essential) is a free set of front-end interview questions (JavaScript, CSS, HTML, and framework questions) with explained answers, for the web-focused interviews that don't revolve around data structures and algorithms.
